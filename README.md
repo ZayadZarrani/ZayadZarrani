@@ -4,9 +4,7 @@
 
 I'm **Zayad Zaraani**, Head of the Dev Department at **REDPASS GROUP**, based in Morocco.
 
-- Mobile apps for iOS and Android, from matching and chat to subscriptions and AI features
-- Pharmacy software, including a pharmacy operating system with on-device medical AI and fridge temperature tracking
-- Security tools for the web, like Motion CAPTCHA
+Interested in solutions that protect people and communities from AI.
 
 I work in English, Arabic and French.
 
