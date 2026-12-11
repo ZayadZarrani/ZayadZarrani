@@ -1,8 +1,8 @@
-![Zayad Zaraani · CEO IT · REDPASS GROUP](assets/banner.svg)
+![Zayad Zaraani · Head of Dev Department · REDPASS GROUP](assets/banner.svg)
 
 ## About me
 
-I'm **Zayad Zaraani**, CEO in charge of IT at **REDPASS GROUP**, based in Morocco.
+I'm **Zayad Zaraani**, Head of the Dev Department at **REDPASS GROUP**, based in Morocco.
 
 - Mobile apps for iOS and Android, from matching and chat to subscriptions and AI features
 - Pharmacy software, including a pharmacy operating system with on-device medical AI and fridge temperature tracking
