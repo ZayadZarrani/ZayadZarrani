@@ -6,7 +6,7 @@ I'm **Zayad Zaraani**, Head of the Dev Department at **REDPASS GROUP**, based in
 
 Interested in solutions that protect people and communities from AI.
 
-I work in English, Arabic and French.
+I work in English, Arabic, Russian, French and Portuguese.
 
 ![divider](assets/divider.svg)
 
