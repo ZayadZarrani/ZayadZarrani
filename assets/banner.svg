@@ -1,23 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
   <defs>
     <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="2" fill="#e10600" opacity="0.7"/>
+      <circle cx="2" cy="2" r="2" fill="#e10600" opacity="0.55"/>
       <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 -16" dur="2.4s" repeatCount="indefinite"/>
     </pattern>
     <pattern id="dots2" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1.6" fill="#ffffff" opacity="0.08"/>
+      <circle cx="10" cy="10" r="1.6" fill="#0a0a0a" opacity="0.12"/>
       <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="16 0" dur="3s" repeatCount="indefinite"/>
     </pattern>
-    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#0a0a0a" stop-opacity="1"/>
-      <stop offset="0.55" stop-color="#0a0a0a" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#0a0a0a" stop-opacity="0"/>
-    </linearGradient>
   </defs>
-  <rect width="1200" height="320" fill="#0a0a0a"/>
+  <rect width="1200" height="320" fill="#ffffff"/>
   <rect width="1200" height="320" fill="url(#dots)"/>
   <rect width="1200" height="320" fill="url(#dots2)"/>
-  <rect width="1200" height="320" fill="url(#fade)"/>
+  <rect x="40" y="56" width="860" height="208" rx="14" fill="#0a0a0a"/>
   <rect x="64" y="86" width="10" height="148" fill="#e10600"/>
   <text x="100" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="1">ZAYAD <tspan fill="#e10600">ZARAANI</tspan></text>
   <text x="102" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#bdbdbd" letter-spacing="4">HEAD OF DEV DEPARTMENT · REDPASS GROUP</text>
