@@ -14,6 +14,7 @@ I work in English, Arabic, Russian, French and Portuguese.
 
 [![Arctic Code Vault Contributor](assets/badge-arctic-code-vault.svg)](https://github.com/ZayadZarrani?tab=achievements)
 [![YOLO](assets/badge-yolo.svg)](https://github.com/ZayadZarrani?tab=achievements)
+[![Quickdraw](assets/badge-quickdraw.svg)](https://github.com/ZayadZarrani?tab=achievements)
 
 ![divider](assets/divider.svg)
 
